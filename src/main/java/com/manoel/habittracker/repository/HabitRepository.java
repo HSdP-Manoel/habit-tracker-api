@@ -7,5 +7,5 @@ import org.springframework.stereotype.Repository;
 
 
 public interface HabitRepository extends JpaRepository<Habit, Long> {
-
+    
 }

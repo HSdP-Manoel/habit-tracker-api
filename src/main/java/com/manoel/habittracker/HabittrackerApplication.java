@@ -8,6 +8,7 @@ public class HabittrackerApplication {
 
 	public static void main(String[] args) {
 		SpringApplication.run(HabittrackerApplication.class, args);
+		
 	}
 
 }

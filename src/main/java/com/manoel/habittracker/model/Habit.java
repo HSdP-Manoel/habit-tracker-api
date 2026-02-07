@@ -11,7 +11,7 @@ import jakarta.persistence.Table;
 public class Habit {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private long Id;
+    private long id;
     private String name;
     private boolean done;
 
@@ -24,7 +24,7 @@ public class Habit {
     }
 
     public long getId() {
-        return Id;
+        return id;
     }
 
     public String getName() {
